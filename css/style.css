@@ -1,0 +1,411 @@
+/* External CSS for Portfolio Website */
+
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    line-height: 1.6;
+}
+
+/* Navigation Styles */
+nav {
+    background-color: #333;
+    padding: 1rem;
+    margin-bottom: 2rem;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    float: left;
+    margin-right: 2rem;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    display: block;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+}
+
+/* Clear fix for navigation */
+nav::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Heading Styles */
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+}
+
+h2 {
+    color: #555;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+    font-style: italic;
+    border-bottom: 2px solid #333;
+    padding-bottom: 0.5rem;
+    margin-top: 2rem;
+    clear: both;
+}
+
+h3 {
+    color: #555;
+    border-bottom: 2px solid #333;
+    padding-bottom: 0.5rem;
+    margin-top: 2rem;
+}
+
+/* General Text and List Styles */
+ul {
+    margin: 1rem 0;
+}
+
+li {
+    margin: 0.5rem 0;
+}
+        
+p {
+    margin: 1rem 0;
+    text-align: justify;
+    font-size: 1.1rem;
+}
+        
+
+/* Homepage specific styles */
+
+/* Hero Section with Background Image */
+.hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../images/background2.jpg');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 1rem 0;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.hero-section h1 {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-section .home-subtitle {
+    color: #f8f9fa;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.hero-section .intro-section {
+    backdrop-filter: blur(5px);
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.hero-section .intro-section h3 {
+    color: white;
+    border-bottom-color: #667eea;
+}
+
+.hero-section .intro-section p {
+    color: white;
+    text-align: justify;
+}
+
+.education-section {
+    background-color: #fff;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.coursework-section {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.coursework-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+    clear: both;
+}
+
+.course-item {
+    background-color: white;
+    padding: 0.8rem;
+    border-radius: 5px;
+    border-left: 3px solid #333;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Experience Page Styles */
+.experience-section {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    border-left: 4px solid #333;
+}
+
+.experience-item {
+    background-color: white;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-left: 3px solid #667eea;
+}
+
+.research-section {
+    background-color: #fff;
+    padding: 2rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.research-item {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    border-left: 3px solid #28a745;
+}
+
+.position {
+    font-weight: bold;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+.organization {
+    color: #667eea;
+    font-weight: bold;
+}
+
+.duration {
+    color: #666;
+    font-style: italic;
+    margin-top: 0.5rem;
+}
+
+.research-title {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.research-details {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Contact Page Styles */
+.intro-text {
+    text-align: center;
+    font-size: 1.1rem;
+    margin: 2rem auto;
+    max-width: 600px;
+    padding: 1.5rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #333;
+}
+
+.contact-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    margin: 1rem 0;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 3px solid #667eea;
+    transition: transform 0.2s ease;
+}
+
+.contact-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.contact-details {
+    flex: 1;
+}
+
+.contact-label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 0.2rem;
+}
+
+.contact-value {
+    color: #666;
+}
+
+.contact-value a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+.contact-value a:hover {
+    color: #333;
+    text-decoration: underline;
+}
+
+.social-section {
+    margin-top: 2rem;
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.social-title {
+    color: #333;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 1.5rem;
+    background-color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Image Gallery Styles */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;    
+    margin: 2rem 0;
+    clear: both;
+}
+
+.gallery::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.image-item {
+    float: left;
+    width: 300px;
+    margin: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.image-item img {
+    width: 100%;
+    max-height: 250px;
+    height: 250px;
+    object-fit: contain;
+    display: block;
+}
+
+.image-caption {
+    padding: 1rem;
+    background-color: #f8f9fa;
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+}
+
+.profile-section {
+    text-align: center;
+    margin-bottom: 3rem;
+    clear: both;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #333;
+    margin: 0 auto 1rem;
+    display: block;
+    float: none;
+}
+
+/* Clear fix utility class */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .image-item {
+        float: none;
+        width: 100%;
+        margin: 1rem 0;
+    }
+    
+    nav ul li {
+        float: none;
+        display: block;
+        margin: 0.5rem 0;
+    }
+    
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+}
